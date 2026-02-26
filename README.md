@@ -1,12 +1,16 @@
-# ✅ To-Do List Application
+# ✅ Advanced To-Do List Application
 
-A GUI-based To-Do List app built using Python Tkinter.
+A GUI-based Advanced To-Do List app built using Python Tkinter.
 
 ## 💡 Features
-- Add, Complete and Delete tasks
-- Filter tasks (All / Active / Completed)
-- Data persists after restart (JSON file)
-- Stats - Total, Active, Completed count
+- Add tasks with Priority (High/Medium/Low)
+- Categories (Work, Personal, Study, Health, Shopping)
+- Due Date with Overdue Alerts
+- Real-time Search
+- Filter by Status, Category, Priority
+- Task Details popup
+- Data persists after restart (JSON)
+- Color coded by Priority
 - Dark theme UI
 
 ## 🛠️ Technologies Used
